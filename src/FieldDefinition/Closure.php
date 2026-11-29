@@ -21,7 +21,7 @@ use Faker\Generator;
  */
 final class Closure implements Resolvable
 {
-    public function __construct(private \Closure $closure)
+    public function __construct(private readonly \Closure $closure)
     {
     }
 

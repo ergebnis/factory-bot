@@ -42,7 +42,7 @@ final class OptionalTest extends Test\Unit\AbstractTestCase
         $fixtureFactory->define(Entity\User::class);
 
         $resolvable = new class() implements FieldDefinition\Resolvable {
-            public function resolve(Generator $faker, FixtureFactory $fixtureFactory)
+            public function resolve(Generator $faker, FixtureFactory $fixtureFactory): object
             {
                 return $fixtureFactory->createOne(Entity\User::class);
             }
