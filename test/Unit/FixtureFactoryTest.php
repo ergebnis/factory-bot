@@ -318,10 +318,10 @@ final class FixtureFactoryTest extends AbstractTestCase
         $this->expectException(Exception\InvalidFieldNames::class);
 
         $fixtureFactory->define(Entity\User::class, [
-            'login' => $faker->userName(),
+            'avatar.height' => $faker->numberBetween(100, 250),
             'avatar.url' => $faker->imageUrl(),
             'avatar.width' => $faker->numberBetween(100, 250),
-            'avatar.height' => $faker->numberBetween(100, 250),
+            'login' => $faker->userName(),
         ]);
     }
 
@@ -339,10 +339,10 @@ final class FixtureFactoryTest extends AbstractTestCase
         $this->expectException(Exception\InvalidFieldNames::class);
 
         $fixtureFactory->createOne(Entity\User::class, [
-            'login' => $faker->userName(),
+            'avatar.height' => $faker->numberBetween(100, 250),
             'avatar.url' => $faker->imageUrl(),
             'avatar.width' => $faker->numberBetween(100, 250),
-            'avatar.height' => $faker->numberBetween(100, 250),
+            'login' => $faker->userName(),
         ]);
     }
 

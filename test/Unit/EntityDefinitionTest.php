@@ -32,8 +32,8 @@ final class EntityDefinitionTest extends Framework\TestCase
     public function testCreateRejectsFieldDefinitionsWhenValuesAreNotFieldDefinitions(mixed $fieldDefinition): void
     {
         $fieldDefinitions = [
-            'foo' => FieldDefinition::value('bar'),
             'bar' => $fieldDefinition,
+            'foo' => FieldDefinition::value('bar'),
         ];
 
         $this->expectException(Exception\InvalidFieldDefinitions::class);
@@ -52,8 +52,8 @@ final class EntityDefinitionTest extends Framework\TestCase
         $classMetadata = $this->createMock(ORM\Mapping\ClassMetadata::class);
 
         $fieldDefinitions = [
-            'foo' => FieldDefinition::value('bar'),
             'bar' => FieldDefinition::value('baz'),
+            'foo' => FieldDefinition::value('bar'),
         ];
 
         $afterCreate = static function ($entity, array $fieldValues): void {

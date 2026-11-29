@@ -22,20 +22,16 @@ use Faker\Generator;
  */
 final class Sequence implements Resolvable
 {
-    private int $sequentialNumber;
-
     /**
      * @throws Exception\InvalidSequence
      */
     public function __construct(
-        private string $value,
-        int $initialNumber,
+        private readonly string $value,
+        private int $sequentialNumber,
     ) {
         if (!\str_contains($value, '%d')) {
             throw Exception\InvalidSequence::value($value);
         }
-
-        $this->sequentialNumber = $initialNumber;
     }
 
     public function resolve(

@@ -29,9 +29,9 @@ final class References implements Resolvable
      * @param array<string, \Closure|mixed|Resolvable> $fieldDefinitionOverrides
      */
     public function __construct(
-        private string $className,
-        private Count $count,
-        private array $fieldDefinitionOverrides = [],
+        private readonly string $className,
+        private readonly Count $count,
+        private readonly array $fieldDefinitionOverrides = [],
     ) {
     }
 

@@ -21,7 +21,7 @@ use Faker\Generator;
  */
 final class Optional implements Resolvable
 {
-    public function __construct(private Resolvable $resolvable)
+    public function __construct(private readonly Resolvable $resolvable)
     {
     }
 
