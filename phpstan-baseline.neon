@@ -49,13 +49,13 @@ parameters:
 			path: example/src/Entity/Organization.php
 
 		-
-			message: '#^Constructor in Example\\Entity\\Repository has parameter \$codeOfConduct with default value\.$#'
+			message: '#^Constructor of Example\\Entity\\Repository has parameter \$codeOfConduct with default value\.$#'
 			identifier: ergebnis.noConstructorParameterWithDefaultValue
 			count: 1
 			path: example/src/Entity/Repository.php
 
 		-
-			message: '#^Constructor in Example\\Entity\\Repository has parameter \$template with default value\.$#'
+			message: '#^Constructor of Example\\Entity\\Repository has parameter \$template with default value\.$#'
 			identifier: ergebnis.noConstructorParameterWithDefaultValue
 			count: 1
 			path: example/src/Entity/Repository.php
@@ -97,7 +97,7 @@ parameters:
 			path: example/src/Entity/Repository.php
 
 		-
-			message: '#^Constructor in Example\\Entity\\User has parameter \$location with default value\.$#'
+			message: '#^Constructor of Example\\Entity\\User has parameter \$location with default value\.$#'
 			identifier: ergebnis.noConstructorParameterWithDefaultValue
 			count: 1
 			path: example/src/Entity/User.php
@@ -163,13 +163,13 @@ parameters:
 			path: src/EntityDefinition.php
 
 		-
-			message: '#^Constructor in Ergebnis\\FactoryBot\\FieldDefinition\\Reference has parameter \$fieldDefinitionOverrides with default value\.$#'
+			message: '#^Constructor of Ergebnis\\FactoryBot\\FieldDefinition\\Reference has parameter \$fieldDefinitionOverrides with default value\.$#'
 			identifier: ergebnis.noConstructorParameterWithDefaultValue
 			count: 1
 			path: src/FieldDefinition/Reference.php
 
 		-
-			message: '#^Constructor in Ergebnis\\FactoryBot\\FieldDefinition\\References has parameter \$fieldDefinitionOverrides with default value\.$#'
+			message: '#^Constructor of Ergebnis\\FactoryBot\\FieldDefinition\\References has parameter \$fieldDefinitionOverrides with default value\.$#'
 			identifier: ergebnis.noConstructorParameterWithDefaultValue
 			count: 1
 			path: src/FieldDefinition/References.php
@@ -555,6 +555,12 @@ parameters:
 		-
 			message: '#^Call to static method PHPUnit\\Framework\\Assert\:\:assertInstanceOf\(\) with ''Example\\\\Entity\\\\Repository'' and Example\\Entity\\Repository will always evaluate to true\.$#'
 			identifier: staticMethod.alreadyNarrowedType
+			count: 1
+			path: test/Unit/FixtureFactoryTest.php
+
+		-
+			message: '#^Importing a variable into a closure by reference should not be used\.$#'
+			identifier: ergebnis.noAssignByReference
 			count: 1
 			path: test/Unit/FixtureFactoryTest.php
 
