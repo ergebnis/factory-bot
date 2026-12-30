@@ -165,7 +165,7 @@ $closure = static function (object $entity, array $fieldValues): void {
 };
 ```
 
-:bulb: You can use the closure to modify the freshly created entity.
+💡 You can use the closure to modify the freshly created entity.
 
 ```php
 <?php
@@ -209,7 +209,7 @@ A field definition can be
 
 You can use the [`FieldDefinition`](src/FieldDefinition.php) factory to create field definitions shipped with this package or implement the `FieldDefinition\Resolvable` interface yourself.
 
-:bulb: Custom field definitions can be useful when you are dealing with identical field definitions over and over again.
+💡 Custom field definitions can be useful when you are dealing with identical field definitions over and over again.
 
 #### Non-nullable fields
 
@@ -281,7 +281,7 @@ var_dump($user->id());            // string
 var_dump($user->organizations()); // array with 1-5 instances of Entity\Organization
 ```
 
-:bulb: It is possible to specify a closure only (will be normalized to `FieldDefinition\Closure`):
+💡 It is possible to specify a closure only (will be normalized to `FieldDefinition\Closure`):
 
 ```php
 <?php
@@ -460,7 +460,7 @@ $user = $fixtureFactory->createOne(Entity\User::class);
 var_dump($user->avatar()); // an instance of Entity\Avatar with height set to 300 and width set to 200
 ```
 
-:exclamation: When resolving the reference, the fixture factory needs to be aware of the referenced entity or embeddable.
+❗ When resolving the reference, the fixture factory needs to be aware of the referenced entity or embeddable.
 
 ##### `FieldDefinition::optionalReference()`
 
@@ -533,7 +533,7 @@ $repository = $withoutOptionalFixtureFactory->createOne(Entity\Repository::class
 var_dump($repository->template()); // null
 ```
 
-:exclamation: When resolving the reference, the fixture factory needs to be aware of the referenced entity or embeddable.
+❗ When resolving the reference, the fixture factory needs to be aware of the referenced entity or embeddable.
 
 ##### `FieldDefinition::references()`
 
@@ -556,7 +556,7 @@ $otherCount = FactoryBot\Count::between(
 );
 ```
 
-:bulb: When you create the count from minimum and maximum values, the fixture factory will resolve its actual value before creating references. This way, you can have variation in the number of references - any number between the minimum and maximum can be assumed.
+💡 When you create the count from minimum and maximum values, the fixture factory will resolve its actual value before creating references. This way, you can have variation in the number of references - any number between the minimum and maximum can be assumed.
 
 A fixture factory using the [`Strategy\DefaultStrategy`](#strategydefaultstrategy) will resolve the field definition to an array with zero or more instances of the entity or embeddable class populated through the fixture factory. Depending on the value of `$count`, the array might be empty.
 
@@ -652,7 +652,7 @@ var_dump($organization->members());      // array with 5 instances of Entity\Use
 var_dump($organization->repositories()); // empty array
 ```
 
-:exclamation: When resolving the references, the fixture factory needs to be aware of the referenced entity or embeddable.
+❗ When resolving the references, the fixture factory needs to be aware of the referenced entity or embeddable.
 
 ##### `FieldDefinition::sequence()`
 
@@ -803,7 +803,7 @@ $user = $fixtureFactory->createOne(Entity\User::class);
 var_dump($user->login()); // 'localheinz'
 ```
 
-:bulb: It is also possible to specify a value only:
+💡 It is also possible to specify a value only:
 
 ```php
 <?php
@@ -922,7 +922,7 @@ final class UserDefinitionProvider implements FactoryBot\EntityDefinitionProvide
 }
 ```
 
-:bulb: While you can use a single entity definition provider to provide definitions for all entities, I recommend using one definition provider per entity. Then you can quickly implement an [auto-review test](example/test/AutoReview/FixtureTest.php) to enforce that an entity definition provider exists for each entity.
+💡 While you can use a single entity definition provider to provide definitions for all entities, I recommend using one definition provider per entity. Then you can quickly implement an [auto-review test](example/test/AutoReview/FixtureTest.php) to enforce that an entity definition provider exists for each entity.
 
 Second, adjust your abstract test case to load definitions from entity definition providers contained in a directory.
 
@@ -1212,7 +1212,7 @@ $persistingFixtureFactory = $fixtureFactory->persisting();
 
 After this point, the fixture factory will automatically persist every entity it creates.
 
-:exclamation: You need to flush the entity manager yourself.
+❗ You need to flush the entity manager yourself.
 
 ### Flushing entities
 
