@@ -1,5 +1,0 @@
-{
-  "symbol-whitelist": [
-    "Doctrine\\ORM\\Mapping\\AssociationMapping"
-  ]
-}
