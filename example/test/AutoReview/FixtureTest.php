@@ -60,15 +60,15 @@ final class FixtureTest extends Test\Unit\AbstractTestCase
 
         $message = \sprintf(
             <<<'TXT'
-Failed asserting that entity provider definitions exist for the following entities:
+                Failed asserting that entity provider definitions exist for the following entities:
 
- - %s
+                 - %s
 
-Expected the following entity provider definitions but either they do not exist or do not implement the "%s" interface:
+                Expected the following entity provider definitions but either they do not exist or do not implement the "%s" interface:
 
- - %s
+                 - %s
 
-TXT
+                TXT
             ,
             \implode(
                 \PHP_EOL . ' - ',
