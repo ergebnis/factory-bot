@@ -22,8 +22,10 @@ final class FalseGenerator extends Generator
         return false;
     }
 
-    public function numberBetween($min = 0, $max = 2147483647): int
-    {
+    public function numberBetween(
+        $min = 0,
+        $max = 2147483647,
+    ): int {
         return \mt_rand(
             $min,
             $max,

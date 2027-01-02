@@ -17,8 +17,10 @@ use Faker\Generator;
 
 final class MinimumGenerator extends Generator
 {
-    public function numberBetween($min = 0, $max = 2147483647): int
-    {
+    public function numberBetween(
+        $min = 0,
+        $max = 2147483647,
+    ): int {
         return $min;
     }
 }
