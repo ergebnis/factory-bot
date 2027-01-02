@@ -29,8 +29,10 @@ final class TrueGenerator extends Generator
      * @param int $min
      * @param int $max
      */
-    public function numberBetween($min = 0, $max = 2147483647): int
-    {
+    public function numberBetween(
+        $min = 0,
+        $max = 2147483647,
+    ): int {
         return \mt_rand(
             $min,
             $max,

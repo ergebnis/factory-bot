@@ -271,7 +271,10 @@ final class FixtureFactory
             $this->faker,
         );
 
-        if ($this->persistAfterCreate && false === $classMetadata->isEmbeddedClass) {
+        if (
+            $this->persistAfterCreate
+            && false === $classMetadata->isEmbeddedClass
+        ) {
             $this->entityManager->persist($entity);
         }
 
